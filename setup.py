@@ -7,7 +7,7 @@ setup(
     python_requires=">=3.10",
     packages=find_packages(exclude=["lexicon", "lexicon.*"]),
     install_requires=[
-        "certbot==5.11.0",
+        "certbot==5.12.1",
         "PyYAML==6.0.4",
         "dns-lexicon==3.26.0",
         "beautifulsoup4==4.15.0",
