@@ -9,7 +9,7 @@ setup(
     install_requires=[
         "certbot==5.12.1",
         "PyYAML==6.0.4",
-        "dns-lexicon==3.26.0",
+        "dns-lexicon==3.28.0",
         "beautifulsoup4==4.15.0",
         "requests==2.34.2",
     ],
